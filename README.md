@@ -1,16 +1,52 @@
-# React + Vite
+React Notes App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple Notes App built using React to practise Two-Way Data Binding, state management, and event handling.
 
-Currently, two official plugins are available:
+Screenshot
+![React Notes App](./src/react_notes_app.png)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Features
 
-## React Compiler
+* Add notes with a title and description.
+* Delete existing notes.
+* Controlled inputs using React useState.
+* Form validation using HTML required.
+* Scrollable notes with automatic text wrapping.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Tech Stack
 
-## Expanding the ESLint configuration
+* React
+* JavaScript
+* Tailwind CSS
+* Vite
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Getting Started
+
+Clone the repository:
+
+git clone YOUR_REPOSITORY_URL
+
+Navigate to the project folder:
+
+cd react-notes-app
+
+Install dependencies:
+
+npm install
+
+Start the development server:
+
+npm run dev
+
+Learning Objectives
+
+* Understanding React components and JSX.
+* Practising Two-Way Data Binding.
+* Managing state using useState.
+* Handling form submissions and events.
+* Rendering lists using .map().
+* Adding and deleting items from arrays.
+
+⸻
+
+Built as a React practice project.
