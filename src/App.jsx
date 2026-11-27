@@ -13,7 +13,11 @@ const App = () => {
     // console.log(title, details);
     const copyTask = [...task]; //(Copy Existing Task Array)
     
-    copyTask.push({title, details}) //(Add New Task Object)
+    copyTask.push({ //(Add New Task Object)
+      title: title.trim(),
+      details: details.trim()
+    }) 
+    
     setTask(copyTask); //(updates the task state with the new array.)
 
     // console.log(task); // React schedules the state update for the next render.
